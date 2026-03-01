@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+scripts/.last_check.json
+venv/
+.venv/
